@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A small collaborative project demonstrating Git and GitHub workflows.">
+  <title>GitHub Collaboration Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="DevFlow home">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span>Dev<span class="brand-accent">Flow</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#workflow">Workflow</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="header-button" href="#workflow">Explore project <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> A collaborative demo project</div>
+        <h1>Build better.<br><span>Work together.</span></h1>
+        <p class="hero-description">
+          Great software is rarely built alone. DevFlow shows how a simple idea
+          becomes a better product through clear teamwork and thoughtful iteration.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#workflow">See how it works <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#about">Discover the project</a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack" aria-hidden="true">
+            <span class="avatar avatar-one">S</span>
+            <span class="avatar avatar-two">F</span>
+            <span class="avatar avatar-three">+</span>
+          </div>
+          <p><strong>One project, shared progress.</strong><br><span>Small commits. Meaningful results.</span></p>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Illustration of a project dashboard">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="dashboard-card">
+          <div class="dashboard-top">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>project-overview</span>
+            <span class="live-label"><span></span> Live</span>
+          </div>
+          <div class="dashboard-body">
+            <div class="dashboard-heading">
+              <div>
+                <span class="mini-label">YOUR WORKSPACE</span>
+                <h2>Project activity</h2>
+              </div>
+              <div class="trend-icon">↗</div>
+            </div>
+            <div class="activity-chart">
+              <div class="chart-grid"></div>
+              <svg viewBox="0 0 420 145" role="img" aria-label="An upward activity trend">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
+                    <stop offset="0%" stop-color="#43d6b5" stop-opacity=".28"/>
+                    <stop offset="100%" stop-color="#43d6b5" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path d="M0 116 C35 108 42 92 75 99 S120 112 145 78 S190 91 218 62 S265 76 292 48 S340 63 365 25 S398 31 420 10 L420 145 L0 145Z" fill="url(#chartFill)"/>
+                <path d="M0 116 C35 108 42 92 75 99 S120 112 145 78 S190 91 218 62 S265 76 292 48 S340 63 365 25 S398 31 420 10" fill="none" stroke="#43d6b5" stroke-width="3.5" stroke-linecap="round"/>
+                <circle cx="365" cy="25" r="5" fill="#101d2b" stroke="#72f0d0" stroke-width="3"/>
+              </svg>
+              <div class="chart-labels"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div>
+            </div>
+            <div class="activity-list">
+              <div class="activity-item">
+                <span class="activity-icon icon-commit">✓</span>
+                <span><strong>New commit</strong><small>README updated</small></span>
+                <time>2m ago</time>
+              </div>
+              <div class="activity-item">
+                <span class="activity-icon icon-branch">⑂</span>
+                <span><strong>Branch created</strong><small>feature/new-layout</small></span>
+                <time>18m ago</time>
+              </div>
+              <div class="activity-item">
+                <span class="activity-icon icon-pr">⇄</span>
+                <span><strong>Pull request</strong><small>Ready for review</small></span>
+                <time>1h ago</time>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-note note-top"><span class="note-check">✓</span><span><strong>Changes saved</strong><small>Everything is up to date</small></span></div>
+        <div class="floating-note note-bottom"><span class="note-branch">⑂</span><span><strong>Teamwork in progress</strong><small>2 contributors</small></span></div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Project principles">
+      <div><strong>01</strong><span>Track every change</span></div>
+      <div><strong>02</strong><span>Work independently</span></div>
+      <div><strong>03</strong><span>Review before merging</span></div>
+      <div><strong>04</strong><span>Build together</span></div>
+    </section>
+
+    <section class="workflow-section section-wrap" id="workflow">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">A SIMPLE WORKFLOW</span>
+          <h2>From first commit<br>to shared success.</h2>
+        </div>
+        <p>Keep work organized, make progress visible, and bring every improvement into the main project with confidence.</p>
+      </div>
+      <div class="workflow-grid">
+        <article class="workflow-card">
+          <span class="step-number">01</span>
+          <div class="step-icon purple-icon">⌘</div>
+          <h3>Start with a plan</h3>
+          <p>Break a big idea into small, focused tasks that are easy to understand and complete.</p>
+          <span class="card-link">Clarity first <span>↗</span></span>
+        </article>
+        <article class="workflow-card featured-card">
+          <span class="step-number">02</span>
+          <div class="step-icon green-icon">⑂</div>
+          <h3>Create your branch</h3>
+          <p>Develop a new feature separately without disrupting the stable version of the project.</p>
+          <span class="card-link">Work safely <span>↗</span></span>
+        </article>
+        <article class="workflow-card">
+          <span class="step-number">03</span>
+          <div class="step-icon orange-icon">⌕</div>
+          <h3>Review together</h3>
+          <p>Discuss the proposed changes, catch issues early, and improve the solution as a team.</p>
+          <span class="card-link">Better decisions <span>↗</span></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section" id="features">
+      <div class="quote-mark">“</div>
+      <blockquote>Good collaboration turns individual contributions into something greater.</blockquote>
+      <p>One shared repository. Many ways to make it better.</p>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-copy">
+        <span class="eyebrow">WHY DEVFLOW?</span>
+        <h2>Progress is better<br><span>when it is shared.</span></h2>
+        <p>This sample website is a starting point for demonstrating a real GitHub collaboration workflow. One contributor creates the project; another improves it through a separate branch and a pull request.</p>
+        <a class="text-link" href="#workflow">Explore the workflow <span>→</span></a>
+      </div>
+      <div class="about-panel">
+        <div class="panel-top"><span>COLLABORATION CHECKLIST</span><span class="panel-menu">•••</span></div>
+        <div class="check-row"><span class="check-box">✓</span><span>Repository created</span><span class="check-state">Done</span></div>
+        <div class="check-row"><span class="check-box">✓</span><span>Feature branch pushed</span><span class="check-state">Done</span></div>
+        <div class="check-row"><span class="check-box pending"></span><span>Pull request reviewed</span><span class="check-state in-progress">Next</span></div>
+        <div class="check-row"><span class="check-box pending"></span><span>Changes merged</span><span class="check-state waiting">Waiting</span></div>
+        <div class="panel-progress"><span></span></div>
+        <div class="panel-footer"><span>Project progress</span><strong>50%</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">&lt;/&gt;</span><span>Dev<span class="brand-accent">Flow</span></span></a>
+    <p>Made to learn. Built to collaborate.</p>
+    <span class="footer-note">Git &amp; GitHub practical demonstration</span>
+  </footer>
+</body>
+</html>
